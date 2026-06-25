@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Steinsprung</title>
+
+    <link rel="manifest" href="./manifest.webmanifest">
+    <link rel="stylesheet" href="./style.css">
+
+    <meta name="theme-color" content="#2c3e50">
+</head>
+<body>
+
+<div class="container">
+    <h1>🪨 Steinsprung</h1>
+
+    <div id="score">Punkte: 0</div>
+
+    <div id="game">
+        <div id="player"></div>
+        <div id="rock"></div>
+    </div>
+
+    <button id="startBtn">Spiel starten</button>
+
+    <p>
+        Springe mit der Leertaste oder per Fingertipp über die Steine.
+        Das Spiel wird immer schneller.
+    </p>
+</div>
+
+<script src="./app.js"></script>
+
+</body>
+</html>

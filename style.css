@@ -1,0 +1,67 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #ecf0f1;
+    text-align: center;
+    padding: 20px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+}
+
+h1 {
+    margin-bottom: 15px;
+}
+
+#score {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+#game {
+    width: 100%;
+    height: 220px;
+    background: white;
+    border: 3px solid #34495e;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#player {
+    width: 40px;
+    height: 40px;
+    background: #27ae60;
+    border-radius: 8px;
+    position: absolute;
+    bottom: 0;
+    left: 50px;
+}
+
+#rock {
+    width: 35px;
+    height: 35px;
+    background: #7f8c8d;
+    border-radius: 50%;
+    position: absolute;
+    bottom: 0;
+    right: -50px;
+}
+
+button {
+    padding: 12px 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+p {
+    margin-top: 15px;
+}
